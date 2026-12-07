@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T07:58:41+00:00",
+  "generatedAt": "2026-12-07T22:47:48+00:00",
   "sources": {
     "Uganda eGP": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
+      "checkedAt": "2026-12-07T22:47:48+00:00",
       "state": "ok",
       "openRecords": 0
     },
     "World Bank": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
+      "checkedAt": "2026-12-07T22:47:48+00:00",
       "state": "ok",
-      "openRecords": 5
+      "openRecords": 6
     },
     "GOAL Uganda": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
+      "checkedAt": "2026-12-07T22:47:48+00:00",
       "state": "ok",
       "openRecords": 0
     },
     "UNDP Procurement Notices": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
+      "checkedAt": "2026-12-07T22:47:48+00:00",
       "state": "ok",
       "openRecords": 4
     },
@@ -28,32 +28,46 @@
       "openRecords": 0
     },
     "Welthungerhilfe Uganda": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
+      "checkedAt": "2026-12-07T22:47:48+00:00",
       "state": "ok",
       "openRecords": 2
     },
     "UNABSEC tender bulletin": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
-      "state": "ok",
-      "openRecords": 84
+      "checkedAt": "2026-11-21T08:29:00+00:00",
+      "state": "reviewed",
+      "openRecords": 55
     },
     "Kenya PPIP": {
       "checkedAt": "2026-12-07T07:58:41+00:00",
-      "state": "ok",
-      "openRecords": 362
+      "state": "cached",
+      "openRecords": 348
     },
     "Tanzania NeST": {
-      "checkedAt": "2026-12-07T07:58:41+00:00",
+      "checkedAt": "2026-12-07T22:47:48+00:00",
       "state": "ok",
-      "openRecords": 165
+      "openRecords": 150
     }
   },
   "coverage": {
     "country": "Uganda",
     "target": 200,
-    "uniqueOpen": 95
+    "uniqueOpen": 67
   },
   "records": [
+    {
+      "source": "UNDP Procurement Notices",
+      "title": "Provision of Baseline and Endline Survey Services",
+      "reference": "UNCDF-00732",
+      "procuringEntity": "UNCDF Uganda",
+      "category": "Consultancy",
+      "location": "Uganda",
+      "region": "Uganda",
+      "closingDate": "2027-01-07T08:59:00+03:00",
+      "publishedDate": "2026-12-07",
+      "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52445",
+      "status": "active",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
     {
       "source": "Tanzania NeST",
       "title": "Design, Construction, and Commissioning of Three (3) Manifolds for Mogas, Gasoil, and Jet A at the Tanga Flow Metering System (Raskazone Oil Terminal)",
@@ -67,7 +81,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR221%2F2026%2F2027%2FW%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -82,7 +96,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=064%2FTZ-DSFA-%2FP179969%2F2026%2F27%2FCS-INDV%2F474672",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -97,7 +111,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=86U2%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -112,7 +126,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F006%2F2026%2F2027%2FG%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -127,7 +141,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR237%2F2026%2F2027%2FG%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -157,7 +171,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR223%2F2026%2F2027%2FG%2F13",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -172,7 +186,37 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F280",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "Supply of ICT and office equipment",
+      "reference": "92/2026/2027/G/20",
+      "procuringEntity": "TANZANIA COMMISION FOR AIDS",
+      "category": "Supplies",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-14T14:00:00+03:00",
+      "publishedDate": "2026-12-07",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=92%2F2026%2F2027%2FG%2F20",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "Construction of charco-dam in Nanjirinji, Miguruwe, Njinjo and Mandawa wards",
+      "reference": "76G4/2026/2027/W/10",
+      "procuringEntity": "KILWA DISTRICT COUNCIL",
+      "category": "Works",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-14T14:00:00+03:00",
+      "publishedDate": "2026-12-07",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=76G4%2F2026%2F2027%2FW%2F10",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -187,7 +231,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=71B3%2F2026%2F2027%2FG%2F158",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -202,7 +246,52 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=44%2F001%2F2026%2F2027%2FG%2F28",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "PROPOSED CONSTRUCTION OF GINGER PROCESSING PLANT TO BE BUILT AT BUHIGWE DISTRICT COUNCIL-KIGOMA REGION",
+      "reference": "43/2026/2027/W/24",
+      "procuringEntity": "MINISTRY OF AGRICULTURE",
+      "category": "Works",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-14T14:00:00+03:00",
+      "publishedDate": "2026-12-07",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=43%2F2026%2F2027%2FW%2F24",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "PROCUREMENT OF TRAINING MATERILAS",
+      "reference": "X11/006/2026/2027/G/115",
+      "procuringEntity": "TARI - UYOLE CENTRE",
+      "category": "Supplies",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-14T10:00:00+03:00",
+      "publishedDate": "2026-12-07",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X11%2F006%2F2026%2F2027%2FG%2F115",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "Provision of canteen services at the Bank of Tanzania Arusha",
+      "reference": "TR152/001/2026/2027/NC/04",
+      "procuringEntity": "BANK OF TANZANIA - ARUSHA BRANCH",
+      "category": "Non-consultancy services",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-14T10:00:00+03:00",
+      "publishedDate": "2026-12-07",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F001%2F2026%2F2027%2FNC%2F04",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -217,7 +306,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=81M6%2F2026%2F2027%2FNC%2F34",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -232,7 +321,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=81M6%2F2026%2F2027%2FNC%2F32",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -505,6 +594,20 @@
       "checkedAt": "2026-12-07T07:58:41+00:00"
     },
     {
+      "source": "World Bank",
+      "title": "Consulting Services for the Preparation of NUSAF-IV Vulnerable and Marginalized Groups Plan (VMGP)",
+      "reference": "UG-OPM-560617-CS-CQS",
+      "procuringEntity": "Office of the Prime Minister",
+      "category": "Consultancy",
+      "location": "Uganda",
+      "region": "Uganda",
+      "closingDate": "2026-12-18T00:00:00+03:00",
+      "publishedDate": "2026-12-06",
+      "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485881",
+      "status": "active",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
       "source": "Kenya PPIP",
       "title": "PROCUREMENT OF MATERIAL HANDLING PLANT EQUIPMENT",
       "reference": "KP1/9A.4/OT/TPT/06/26-27",
@@ -592,7 +695,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F309",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -607,7 +710,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F308",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -652,7 +755,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F001%2F2026%2F2027%2FNC%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -667,7 +770,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR91%2F2026%2F2027%2FNC%2F49",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -682,7 +785,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F006%2F2026%2F2027%2FW%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -697,7 +800,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F006%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -712,7 +815,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR191%2F002%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -772,7 +875,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7916%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -787,7 +890,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F014%2F2026%2F2027%2FW%2F69",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -802,7 +905,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR72%2F2026%2F2027%2FW%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -817,7 +920,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR177%2F0010%2F2026%2F2027%2FNC%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -832,7 +935,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR176%2F2026%2F2027%2FW%2F20",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -847,7 +950,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR140%2F002%2F2026%2F2027%2FW%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -862,7 +965,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR126%2F2026%2F2027%2FW%2F06",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -877,7 +980,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F025%2F2026%2F2027%2FW%2F76",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -892,7 +995,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F025%2F2026%2F2027%2FW%2F75",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -907,7 +1010,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F025%2F2026%2F2027%2FW%2F59",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -922,7 +1025,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F025%2F2026%2F2027%2FW%2F54",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -937,7 +1040,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F016%2F2026%2F2027%2FW%2F61",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -952,7 +1055,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F95",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -967,7 +1070,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F94",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -982,7 +1085,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F89",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -997,7 +1100,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F87",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1012,7 +1115,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F132",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1027,7 +1130,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F128",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1042,7 +1145,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F112",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1057,7 +1160,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F100",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1087,7 +1190,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=86U10%2F2026%2F2027%2FG%2F217",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1102,7 +1205,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=8423%2F2026%2F2027%2FG%2F48",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1117,7 +1220,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=52%2F035%2F2026%2F2027%2FG%2F34",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1132,7 +1235,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=03%2F2026%2F2027%2FNC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1237,7 +1340,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FNC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1297,7 +1400,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=81M3%2F2026%2F2027%2FNC%2F64",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1566,7 +1669,7 @@
       "publishedDate": "2026-12-03",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485335",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1641,7 +1744,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FNC%2F53",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1700,7 +1803,7 @@
       "publishedDate": "2026-12-03",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52335",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1715,7 +1818,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR237%2F2026%2F2027%2FG%2F35",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1730,7 +1833,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR237%2F2026%2F2027%2FG%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1745,7 +1848,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F001%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1760,7 +1863,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR0005%2F2026%2F2027%2FG%2F29",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1850,22 +1953,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=DM32%2F2026%2F2027%2FNC%2F17",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of Furniture and Equipment for Kikuletwa Campus",
-      "reference": "TR51/2026/2027/G/37",
-      "procuringEntity": "ARUSHA TECHNICAL COLLEGE",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-10T14:00:00+03:00",
-      "publishedDate": "2026-12-03",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR51%2F2026%2F2027%2FG%2F37",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1880,7 +1968,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FG%2F56",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1895,7 +1983,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR223%2F2026%2F2027%2FG%2F15",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1910,7 +1998,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F40",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1925,7 +2013,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR137%2F2026%2F2027%2FG%2F158",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1940,7 +2028,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR121%2F2026%2F2027%2FG%2F66",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1955,7 +2043,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F020%2F2026%2F2027%2FW%2F66",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1970,22 +2058,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F020%2F2026%2F2027%2FW%2F65",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Periodic maintenance along Msamala - Mwengemshindo - Mwanamonga road in Songea municipal",
-      "reference": "S10/020/2026/2027/W/64",
-      "procuringEntity": "TARURA - RUVUMA REGIONAL OFFICE",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-10T14:00:00+03:00",
-      "publishedDate": "2026-12-03",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F020%2F2026%2F2027%2FW%2F64",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2000,7 +2073,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F020%2F2026%2F2027%2FW%2F62",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2015,7 +2088,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F003%2F2026%2F2027%2FW%2F127",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2030,7 +2103,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=81M1%2F2026%2F2027%2FG%2F101",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2045,7 +2118,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=77H5%2F2026%2F2027%2FW%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2060,7 +2133,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=53%2F005%2F2026%2F2027%2FG%2F28",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2300,7 +2373,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F022%2F2026%2F2027%2FW%2F13",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2315,7 +2388,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F015%2F2026%2F2027%2FW%2F82",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2330,7 +2403,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F009%2F2026%2F2027%2FW%2F115",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2360,7 +2433,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR237%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2375,7 +2448,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR221%2F2026%2F2027%2FG%2F46",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2750,7 +2823,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C4%2F2026%2F2027%2FW%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2765,7 +2838,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FW%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2811,6 +2884,21 @@
       "status": "active",
       "country": "Kenya",
       "checkedAt": "2026-12-07T07:58:41+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "SURVEY, PLANNING, CONSTRUCTION, ADVERTISEMENT AND SALES OF PLOTS",
+      "reference": "83P1/2026/2027/C/01",
+      "procuringEntity": "BARIADI DISTRICT COUNCIL",
+      "category": "Consultancy",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-14T10:00:00+03:00",
+      "publishedDate": "2026-12-02",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=83P1%2F2026%2F2027%2FC%2F01",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3245,7 +3333,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR191%2F001%2F2026%2F2027%2FG%2F211",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3290,7 +3378,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR118%2F2026%2F2027%2FG%2F64",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3305,7 +3393,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR61%2F2026%2F2027%2FG%2F74",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3320,7 +3408,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F001%2F2026%2F2027%2FNC%2F09",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3335,7 +3423,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR177%2F2026%2F2027%2FNC%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3350,7 +3438,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR165%2F2026%2F2027%2FG%2F06",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3365,7 +3453,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR126%2F2026%2F2027%2FG%2F46",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3380,7 +3468,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S5%2F001%2F2026%2F2027%2FNC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3395,7 +3483,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F50",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3410,7 +3498,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F43",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3425,7 +3513,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F26",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3440,7 +3528,22 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "Routine Maintenance of Paved Roads (RM 1) (23.39Km) in Kinondoni District.",
+      "reference": "S10/002/2026/2027/W/18",
+      "procuringEntity": "TARURA - DAR ES SALAAM REGIONAL OFFICE",
+      "category": "Works",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-10T14:00:00+03:00",
+      "publishedDate": "2026-12-02",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F18",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3455,7 +3558,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z2%2F2026%2F2027%2FG%2F378",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3470,7 +3573,22 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=76G4%2F2026%2F2027%2FG%2F145",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "Supply of Office Computer Supplies and Accessories",
+      "reference": "72C7/2026/2027/G/47",
+      "procuringEntity": "CHEMBA DISTRICT COUNCIL",
+      "category": "Supplies",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-10T14:00:00+03:00",
+      "publishedDate": "2026-12-02",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C7%2F2026%2F2027%2FG%2F47",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3485,7 +3603,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=52%2F038%2F2026%2F2027%2FG%2F13",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3500,7 +3618,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=44%2F002%2F2026%2F2027%2FW%2F11",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3515,7 +3633,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=87V5%2F2026%2F2027%2FNC%2F23",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3530,7 +3648,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=87V5%2F2026%2F2027%2FNC%2F22",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3545,7 +3663,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=87V5%2F2026%2F2027%2FNC%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3564,6 +3682,21 @@
     },
     {
       "source": "Tanzania NeST",
+      "title": "Provision of Transport Services of Tractors and implements from Bugwema- Musoma Rural, Mwanza and Ifakara to VETA Kilindi Mabalanga",
+      "reference": "TR95/2026/2027/NC/45",
+      "procuringEntity": "TANZANIA COTTON BOARD",
+      "category": "Non-consultancy services",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-10T10:00:00+03:00",
+      "publishedDate": "2026-12-02",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR95%2F2026%2F2027%2FNC%2F45",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
       "title": "PROVISION OF CESSPIT/SEPTIC TANK EMPTYING AND SEWAGE CLEANING SERVICES AT JKCI DAR GROUP",
       "reference": "TR133/001/2026/2027/NC/04",
       "procuringEntity": "JAKAYA KIKWETE CARDIAC INSTITUTE - DAR GROUP HOSPITAL",
@@ -3575,7 +3708,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR133%2F001%2F2026%2F2027%2FNC%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3590,7 +3723,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR129%2F001%2F2026%2F2027%2FG%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3605,7 +3738,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F020%2F2026%2F2027%2FW%2F67",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3620,7 +3753,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F017%2F2026%2F2027%2FG%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3635,7 +3768,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F001%2F2026%2F2027%2FW%2F29",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3665,7 +3798,22 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=79K4%2F2026%2F2027%2FW%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "ROUTINE MAINTENANCE OF HIARI YA MOYO, TULIANI - IPUGASA, MPANGA - UTENGULE, V60 - MIWANGANI - KICHANGANI, MLIMBA - MSOLWA, CHISANO - HALT - KIFINYA, MDOKONYOLE, YERIKO - MISHASHA, CHITA HEALTH CENTRE, MLIMBA - DAMPO, LONDO - MATETE, MCHOMBE - LUKORONGO ROADS AND DRAINAGE STRUCTURES IN MLIMBA DISTRICT COUNCIL",
+      "reference": "79K4/2026/2027/W/16",
+      "procuringEntity": "MLIMBA DISTRICT COUNCIL",
+      "category": "Works",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-10T10:00:00+03:00",
+      "publishedDate": "2026-12-02",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=79K4%2F2026%2F2027%2FW%2F16",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3920,7 +4068,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3935,7 +4083,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR10%2F2026%2F2027%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4325,7 +4473,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR223%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4340,7 +4488,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=71B8%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4400,7 +4548,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=86U10%2F2026%2F2027%2FNC%2F111",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4535,7 +4683,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FG%2F140",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4550,7 +4698,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR46%2F2026%2F2027%2FG%2F13",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4565,7 +4713,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FG%2F77",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4580,7 +4728,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F43",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4595,7 +4743,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=86U6%2F2026%2F2027%2FNC%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4610,7 +4758,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C2%2F2026%2F2027%2FW%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4625,7 +4773,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=47BB5%2F2026%2F2027%2FW%2F15",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4670,7 +4818,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=83P9%2F2026%2F2027%2FG%2F46",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4685,7 +4833,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=81M2%2F2026%2F2027%2FW%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4700,7 +4848,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR64%2F2026%2F2027%2FG%2F23",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4730,7 +4878,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z3%2F2026%2F2027%2FNC%2F35",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4835,7 +4983,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR201%2FCCP%2FP155759%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4850,7 +4998,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR159%2F2026%2F2027%2FW%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4895,7 +5043,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F146",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4910,7 +5058,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C8%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5033,231 +5181,6 @@
       "checkedAt": "2026-12-07T07:58:41+00:00"
     },
     {
-      "source": "Tanzania NeST",
-      "title": "Proposed Construction of cold room storage for seed testing laboratory at TOSCI Southern Highland Zone",
-      "reference": "TR39/2026/2027/W/12",
-      "procuringEntity": "TANZANIA OFFICIAL SEED CERTIFICATION INSTITUTE",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR39%2F2026%2F2027%2FW%2F12",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of SMS – Secondary",
-      "reference": "TR187/2026/2027/NC/05",
-      "procuringEntity": "NATIONAL HEALTH INSURANCE FUND",
-      "category": "Non-consultancy services",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR187%2F2026%2F2027%2FNC%2F05",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Provision Of Debt Collection Services at the Bank of Tanzania Dar es Salaam",
-      "reference": "TR152/2026/2027/NC/25",
-      "procuringEntity": "BANK OF TANZANIA",
-      "category": "Non-consultancy services",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FNC%2F25",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of engineering working tools and safety gears at the Bank of Tanzania, Dar es salaam",
-      "reference": "TR152/2026/2027/G/17",
-      "procuringEntity": "BANK OF TANZANIA",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F17",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Procurement of Beds, Desks, Shelves, Tables, Chairs and Cabinets",
-      "reference": "TR135/2026/2027/G/201",
-      "procuringEntity": "LIVESTOCK TRAINING AGENCY",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR135%2F2026%2F2027%2FG%2F201",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "SUPPLY OF ICT EQUIPMENT AND ACCESSORIES",
-      "reference": "TR118/2026/2027/G/40",
-      "procuringEntity": "MUHIMBILI ORTHOPAEDIC INSTITUTE",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR118%2F2026%2F2027%2FG%2F40",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of environmental monitoring devices and consumables",
-      "reference": "TR00/01/2026/2027/G/98",
-      "procuringEntity": "STAMIGOLD COMPANY LIMITED",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F98",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of Walk through metal detector and X Ray baggage metal scanner",
-      "reference": "TR00/01/2026/2027/G/84",
-      "procuringEntity": "STAMIGOLD COMPANY LIMITED",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F84",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of Working Tools and Instruments",
-      "reference": "TR00/01/2026/2027/G/42",
-      "procuringEntity": "STAMIGOLD COMPANY LIMITED",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F42",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of Plant General Maintenance Parts",
-      "reference": "TR00/01/2026/2027/G/11",
-      "procuringEntity": "STAMIGOLD COMPANY LIMITED",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F11",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of Plant Maintenance General Consumables",
-      "reference": "TR00/01/2026/2027/G/05",
-      "procuringEntity": "STAMIGOLD COMPANY LIMITED",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F05",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of Diesel and Petrol",
-      "reference": "FA/2026/2027/113/TR176/G/03",
-      "procuringEntity": "MBEYA URBAN WATER SUPPLY AND SANITATION AUTHORITY",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F113%2FTR176%2FG%2F03",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Upgrading of Goba Kinzudi and Faru roads to Bitumen standard in Ubungo Municipality",
-      "reference": "88Z4/2026/2027/W/55",
-      "procuringEntity": "UBUNGO MUNICIPAL COUNCIL",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z4%2F2026%2F2027%2FW%2F55",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "CONSTRUCTION OF LORRY PARKING AT BICHA AREA IN KONDOA TOWN COUNCIL",
-      "reference": "72C8/2026/2027/W/06",
-      "procuringEntity": "KONDOA TOWN COUNCIL",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C8%2F2026%2F2027%2FW%2F06",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "To construction toilet block at Mlango wa chuma market",
-      "reference": "8626/2026/2027/W/21",
-      "procuringEntity": "TANGA CITY COUNCIL",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-30",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=8626%2F2026%2F2027%2FW%2F21",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
       "source": "Kenya PPIP",
       "title": "PROPOSED CONSTRUCTION OF MULTIPURPOSE HALL",
       "reference": "GTTC/TN/01/2026/2027",
@@ -5330,7 +5253,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2FCCP%2FP165660%2F2026%2F2027%2FC%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5360,7 +5283,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FW%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5375,7 +5298,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=84R5%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5390,7 +5313,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR73%2F2026%2F2027%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5495,7 +5418,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FC%2F06",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5525,7 +5448,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FW%2F06",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5720,7 +5643,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F022%2F2026%2F2027%2FW%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5735,7 +5658,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F022%2F2026%2F2027%2FW%2F11",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5750,7 +5673,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F022%2F2026%2F2027%2FW%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5825,7 +5748,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR196%2F2026%2F2027%2FW%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5883,66 +5806,6 @@
       "closingDate": "2026-12-08T02:00:00+03:00",
       "publishedDate": "2026-11-27",
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315153",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Provision of Consultancy services for Development of Plot No. 271 Chato Street",
-      "reference": "TR205/2025/2026/C/03",
-      "procuringEntity": "SUGAR BOARD OF TANZANIA",
-      "category": "Consultancy",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-27",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR205%2F2025%2F2026%2FC%2F03",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of GYM Equipments for TRC staff fitness centre.",
-      "reference": "TR126/2026/2027/G/45",
-      "procuringEntity": "TANZANIA RAILWAYS CORPORATION",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-27",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR126%2F2026%2F2027%2FG%2F45",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "REQUEST FOR PROPOSAL (RFP) CONSULTANCY SERVICES FOR THE ESTABLISHMENT OF A KENYA REINSURANCE CORPORATION LIAISON OFFICE IN KIGALI RWANDA",
-      "reference": "KRC/ 2025/ 2493/587",
-      "procuringEntity": "Kenya Reinsurance Corporation Ltd",
-      "category": "Consultancy",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-27",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/315148",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "PROVISION OF CONSULTANCY SERVICES FOR SUPPLY, INSTALLATION, CUSTOMIZATION OF ASSET MANAGEMENT SYSTEM, ASSET VERIFICATION AND ASSET TAGGING FOR NAIROBI CITY COUNTY GOVERNMENT ASSETS",
-      "reference": "NCC/FIN/AM/RFP/109 /2026-2027",
-      "procuringEntity": "Nairobi County Government",
-      "category": "Consultancy",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T11:30:00+03:00",
-      "publishedDate": "2026-11-27",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/315248",
       "status": "active",
       "country": "Kenya",
       "checkedAt": "2026-12-07T07:58:41+00:00"
@@ -6290,7 +6153,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FG%2F162",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6319,7 +6182,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483741",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "World Bank",
@@ -6333,7 +6196,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483756",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "World Bank",
@@ -6347,7 +6210,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483699",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6378,6 +6241,21 @@
       "status": "active",
       "country": "Kenya",
       "checkedAt": "2026-12-07T07:58:41+00:00"
+    },
+    {
+      "source": "Tanzania NeST",
+      "title": "SUPPLY, INSTALLATION AND COMISSIONING OF CCTV CAMERA: LOT 1, ALONG TANZAM AND CENTRAL CORRIDOR FOR 21 WEIGHBRIDGE STATIONS",
+      "reference": "TR36/2026/2027/G/36",
+      "procuringEntity": "TANZANIA NATIONAL ROADS AGENCY",
+      "category": "Supplies",
+      "location": "Tanzania",
+      "region": "Tanzania",
+      "closingDate": "2026-12-18T14:00:00+03:00",
+      "publishedDate": "2026-11-25",
+      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F2026%2F2027%2FG%2F36",
+      "status": "active",
+      "country": "Tanzania",
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6426,21 +6304,6 @@
     },
     {
       "source": "Tanzania NeST",
-      "title": "SUPPLY, INSTALLATION AND COMISSIONING OF CCTV CAMERA: LOT 1, ALONG TANZAM AND CENTRAL CORRIDOR FOR 21 WEIGHBRIDGE STATIONS",
-      "reference": "TR36/2026/2027/G/36",
-      "procuringEntity": "TANZANIA NATIONAL ROADS AGENCY",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-11T14:00:00+03:00",
-      "publishedDate": "2026-11-25",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F2026%2F2027%2FG%2F36",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
       "title": "Construction of the Convection Center, Hotel Building and Facilities in Bariadi Town Council Simiyu Tanzania",
       "reference": "47BB1/2026/2027/W/03",
       "procuringEntity": "BARIADI TOWN COUNCIL",
@@ -6452,7 +6315,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=47BB1%2F2026%2F2027%2FW%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6482,7 +6345,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR007%2F2026%2F2027%2FNC%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6512,21 +6375,6 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314932",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Provision of Consultancy services for designing of the basic infrastructure of the Bagamoyo Special Economic Zone (151Ha) located at Zinga Bagamoyo",
-      "reference": "44/002/2026/2027/C/31",
-      "procuringEntity": "TANZANIA INVESTMENT AND SPECIAL ECONOMIC ZONES",
-      "category": "Consultancy",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-25",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=44%2F002%2F2026%2F2027%2FC%2F31",
-      "status": "active",
-      "country": "Tanzania",
       "checkedAt": "2026-12-07T07:58:41+00:00"
     },
     {
@@ -6721,7 +6569,7 @@
       "publishedDate": "2026-11-24",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52056",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6871,7 +6719,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=064%2FTZ-DSFA+%2FP179969%2F2026%2F2027%2F-GO-RFB-518937",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "World Bank",
@@ -6885,7 +6733,7 @@
       "publishedDate": "2026-11-23",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483115",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6963,36 +6811,6 @@
       "checkedAt": "2026-12-07T07:58:41+00:00"
     },
     {
-      "source": "Tanzania NeST",
-      "title": "Rehabilitation of Mvuvi House in Dar es Salaam",
-      "reference": "TR99/TASFAM/P179969/2025/2026/W/08; TZ-MLF-512189-CW-RFB",
-      "procuringEntity": "MINISTRY OF LIVESTOCK AND FISHERIES - TASFAM",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-23",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR99%2FTASFAM%2FP179969%2F2025%2F2026%2FW%2F08%3B+TZ-MLF-512189-CW-RFB",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Supply of ICT and Network Equipment at TOSCI Head Office in Morogoro",
-      "reference": "TR39/2026/2027/G/48",
-      "procuringEntity": "TANZANIA OFFICIAL SEED CERTIFICATION INSTITUTE",
-      "category": "Supplies",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-23",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR39%2F2026%2F2027%2FG%2F48",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
       "source": "Kenya PPIP",
       "title": "MULTINATIONAL: KENYA - SOUTH SUDAN ROAD CORRIDOR LESSERU\u0002KITALE AND MORPUS-LOKICHAR ROAD UPGRADING PROJECT PHASE 1 PROJECT CONSULTANCY SERVICES FOR THE MANAGEMENT OF GENDER RELATED SOCIAL RISKS – GENDER BASED VIOLENCE (GBV), SEXUAL EXPLOITATION AND ABUSE (SEA)/SEXUAL HARASSMENT (SH), FEMALE GENITAL MUTILATION (FGM) AND EARLY AND CHILD MARRIAGES ASSOCIATED WITH CIVIL WORKS",
       "reference": "KeNHA/3017/2026",
@@ -7035,202 +6853,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=78J6%2F2026%2F2027%2FW%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Proposed Major Rehabilitation of Bank of Tanzania Apartments at Mbezi Beach Dar es Salaam (Phase I)",
-      "reference": "TR152/2026/2027/W/06",
-      "procuringEntity": "BANK OF TANZANIA",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FW%2F06",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Supply and Delivery of Motorcycles",
-      "reference": "CAKITUI/T/31/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Supplies",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313922",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Servicing and Maintenance of Assembly Motor Vehicles (Minor and Medium) Service Re-Advert",
-      "reference": "CAKITUI/T/30/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313921",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Legal Services to The County Assembly of Kitui",
-      "reference": "CAKITUI/T/29/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313920",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Plant Equipment and Machinery Insurance Cover",
-      "reference": "CAKITUI/T/28/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/314161",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "PROVISION OF BUILDING INSURANCE COVER",
-      "reference": "CAKITUI/T/27/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/314155",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Assembly Motor Vehicles Insurance Cover.",
-      "reference": "CAKITUI/T/26/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313924",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Group Personal Accident (GPA) and Group Life (GL) Insurance Cover For, Members of County Assembly, Speaker, Board Members and Staff",
-      "reference": "CAKITUI/T/25/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/314148",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Purchase of Land for The Proposed Construction of Other County Assembly of Kitui Offices and Amenities Re-Advert",
-      "reference": "CAKITUI/T/24/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Supplies",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313919",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Supply of Fuel, Oil and Lubricants Re-Advert",
-      "reference": "CAKITUI/T/23/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Supplies",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313918",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Repair and Maintenance of ICT Equipment Re-Advert",
-      "reference": "CAKITUI/T/22/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313917",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Hotel and Conference Services at Nairobi County Re-Advert",
-      "reference": "CAKITUI/T/20/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313915",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Kenya PPIP",
-      "title": "Provision of Hotel and Conference Services at Mombasa County-Re-Advert",
-      "reference": "CAKITUI/T/19/2026-2027",
-      "procuringEntity": "County Assembly Of Kitui",
-      "category": "Non-consultancy services",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-20",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/313914",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7263,35 +6886,6 @@
       "checkedAt": "2026-12-07T07:58:41+00:00"
     },
     {
-      "source": "UNDP Procurement Notices",
-      "title": "Construction of proposed roadside market at wobulenzi town council",
-      "reference": "UNDP-UGA-00615",
-      "procuringEntity": "UNDP Uganda",
-      "category": "Works",
-      "location": "Uganda",
-      "region": "Uganda",
-      "closingDate": "2026-12-07T15:00:00+03:00",
-      "publishedDate": "2026-11-19",
-      "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=51923",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "Rehabilitation Of Mwanza – Shinyanga /Mwanza Border Road (104.5 Km) To Bitumen Standard; Lot 1: Mwanza – Usagara (25 Km) Section",
-      "reference": "TR36/2026/2027/W/20",
-      "procuringEntity": "TANZANIA NATIONAL ROADS AGENCY",
-      "category": "Works",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-19",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F2026%2F2027%2FW%2F20",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
       "source": "Tanzania NeST",
       "title": "Supply and Commissioning of Boats for TASAC",
       "reference": "TR225/2026/2027/G/07",
@@ -7304,7 +6898,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR225%2F2026%2F2027%2FG%2F07",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7484,7 +7078,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F001%2F2025%2F2026%2FW%2F09",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7513,7 +7107,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7527,7 +7122,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7541,7 +7137,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7555,7 +7152,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7569,7 +7167,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7583,7 +7182,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7597,7 +7197,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7611,7 +7212,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -7625,7 +7227,8 @@
       "publishedDate": "2026-11-17",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/5K0BVplYY1NoN5SzWY34H5zDvB1wlvwh9TFw1gTl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T05:06:59+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7673,314 +7276,6 @@
       "checkedAt": "2026-12-07T07:58:41+00:00"
     },
     {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for plumbing works and materials",
-      "reference": "NMG Uganda · Category C · Item 22",
-      "procuringEntity": "Nation Media Group",
-      "category": "Works",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for construction, civil works and fabrication",
-      "reference": "NMG Uganda · Category C · Item 21",
-      "procuringEntity": "Nation Media Group",
-      "category": "Works",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for local and international TV programmes",
-      "reference": "NMG Uganda · Category B · Item 20",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for videography, photographic equipment hire and DJ services",
-      "reference": "NMG Uganda · Category B · Item 19",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for fleet management systems",
-      "reference": "NMG Uganda · Category B · Item 18",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for forklift servicing and repairs",
-      "reference": "NMG Uganda · Category B · Item 17",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for generator repair and maintenance",
-      "reference": "NMG Uganda · Category B · Item 16",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for digital training",
-      "reference": "NMG Uganda · Category B · Item 15",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for HR consultancy, training, recruitment and counselling",
-      "reference": "NMG Uganda · Category B · Item 14",
-      "procuringEntity": "Nation Media Group",
-      "category": "Consultancy",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for office furniture repairs",
-      "reference": "NMG Uganda · Category B · Item 13",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for studio set design and studio construction",
-      "reference": "NMG Uganda · Category B · Item 12",
-      "procuringEntity": "Nation Media Group",
-      "category": "Non-consultancy services",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for transmitters, antennas and parts",
-      "reference": "NMG Uganda · Category A · Item 11",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for camera and telegraphic equipment supply and maintenance",
-      "reference": "NMG Uganda · Category A · Item 10",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for strapping rolls and double-sided tape",
-      "reference": "NMG Uganda · Category A · Item 09",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for strapping machine supply and maintenance",
-      "reference": "NMG Uganda · Category A · Item 08",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for fuel and lubricants",
-      "reference": "NMG Uganda · Category A · Item 07",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for printing-press consumables and spares",
-      "reference": "NMG Uganda · Category A · Item 06",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for press plates, chemicals, inks and blankets",
-      "reference": "NMG Uganda · Category A · Item 05",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for broadcast and press equipment supply and maintenance",
-      "reference": "NMG Uganda · Category A · Item 04",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for weighing scale supply and maintenance",
-      "reference": "NMG Uganda · Category A · Item 03",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for generators",
-      "reference": "NMG Uganda · Category A · Item 02",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Prequalification for Apple desktop computers and laptops",
-      "reference": "NMG Uganda · Category A · Item 01",
-      "procuringEntity": "Nation Media Group",
-      "category": "Supplies",
-      "location": "Namuwongo, Kampala",
-      "region": "Central Uganda",
-      "closingDate": "2026-12-07T16:30:00+03:00",
-      "publishedDate": "2026-11-17",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/8GbjqXn0eFAxpNcXE1C2ppfLkCNn5HZwbwClgw48.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
       "source": "Kenya PPIP",
       "title": "PROPOSED CONSTRUCTION OF FIVE DOOR TOILET BLOCK",
       "reference": "MACHUNGURU PRY/01/T/2026-2027",
@@ -8007,7 +7302,8 @@
       "publishedDate": "2026-11-16",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/nqpK88kVH22WRbyNQMHg882S9wseUhpDiOgNEvOl.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8036,7 +7332,7 @@
       "publishedDate": "2026-11-16",
       "bidDocumentsUrl": "https://eu.eu-supply.com/ctm/Supplier/PublicPurchase/463259/0/0?b=WELTHUNGERHILFE",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Welthungerhilfe Uganda",
@@ -8050,7 +7346,7 @@
       "publishedDate": "2026-11-16",
       "bidDocumentsUrl": "https://eu.eu-supply.com/ctm/Supplier/PublicPurchase/463254/0/0?b=WELTHUNGERHILFE",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -8065,7 +7361,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FC%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -8080,7 +7376,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F56",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8140,120 +7436,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FC%2F11",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "Tanzania NeST",
-      "title": "PROVISION OF CONSULTANCY SERVICE FOR SUPERVISION OF WORK, MANAGEMENT OF CONTRACT AND COMMISSION OF NEW STATE OF ART TUG BOATS HAVING THE BOLLARD PULL OF 30TONS IN WHICH 2 ARE INTENDED TO BE BUILT IN LAKE TANGANYIKA, 1 INTENDED TO BE BUILT IN LAKE VICTORIA AND 1 INTENDED TO BE BUILT IN LAKE NYASA",
-      "reference": "TR173/2025/2026/C/23",
-      "procuringEntity": "TANZANIA SHIPPING COMPANY LIMITED",
-      "category": "Consultancy",
-      "location": "Tanzania",
-      "region": "Tanzania",
-      "closingDate": "2026-12-07T14:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR173%2F2025%2F2026%2FC%2F23",
-      "status": "active",
-      "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Event management for the wildlife college",
-      "reference": "UWRTC/SRVCS/26-27/00001",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Non-consultancy services",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "IT equipment and accessories for the wildlife college",
-      "reference": "UWRTC/SPLS/26-27/00012",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Supplies",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Production and supply of promotional materials for the wildlife college",
-      "reference": "UWRTC/SPLS/26-27/00011",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Supplies",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Electrical, plumbing and water management materials and repairs",
-      "reference": "UWRTC/SPLS/26-27/00010",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Supplies",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Stationery for the wildlife college",
-      "reference": "UWRTC/SPLS/26-27/00009",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Supplies",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Pharmaceutical supplies for the wildlife college",
-      "reference": "UWRTC/SPLS/26-27/00008",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Supplies",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
-    },
-    {
-      "source": "UNABSEC tender bulletin",
-      "title": "Maintenance of air conditioning and firefighting equipment",
-      "reference": "UWRTC/NCONS/26-27/00003",
-      "procuringEntity": "Uganda Wildlife Research and Training College",
-      "category": "Non-consultancy services",
-      "location": "Kasese",
-      "region": "Western Uganda",
-      "closingDate": "2026-12-07T12:00:00+03:00",
-      "publishedDate": "2026-11-13",
-      "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/4tBLlGCeDpBIOSEVHyAGQSKOmx5ec8ecymPfYcWj.pdf",
-      "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8297,7 +7480,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8311,7 +7495,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8325,7 +7510,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8339,7 +7525,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8353,7 +7540,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8367,7 +7555,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8381,7 +7570,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8395,7 +7585,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8409,7 +7600,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8423,7 +7615,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8437,7 +7630,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8451,7 +7645,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8465,7 +7660,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8479,7 +7675,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8493,7 +7690,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8507,7 +7705,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8521,7 +7720,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8535,7 +7735,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8549,7 +7750,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8563,7 +7765,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8577,7 +7780,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8591,7 +7795,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8605,7 +7810,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8619,7 +7825,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8633,7 +7840,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8647,7 +7855,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8661,7 +7870,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8675,7 +7885,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8689,7 +7900,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8703,7 +7915,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8717,7 +7930,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8731,7 +7945,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8745,7 +7960,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8759,7 +7975,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8773,7 +7990,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8787,7 +8005,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8801,7 +8020,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8815,7 +8035,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8829,7 +8050,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8843,7 +8065,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8857,7 +8080,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8871,7 +8095,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8885,7 +8110,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8899,7 +8125,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "UNABSEC tender bulletin",
@@ -8913,7 +8140,8 @@
       "publishedDate": "2026-11-12",
       "bidDocumentsUrl": "https://www.unabsec.co.ug/storage/tenders/documents/cBK2NwT5da6y7QSBpo30Hu1OhHnWtSeyPohZYfnF.pdf",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "verification": "buyer-notice",
+      "checkedAt": "2026-11-21T08:29:00+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8958,7 +8186,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FW%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9033,7 +8261,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F2026%2F2027%2FW%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -9048,7 +8276,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FW%2F07",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9078,7 +8306,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F020%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9183,7 +8411,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR173%2F2026%2F2027%2FW%2F14",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9212,7 +8440,7 @@
       "publishedDate": "2026-10-12",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=50604",
       "status": "active",
-      "checkedAt": "2026-12-07T07:58:41+00:00"
+      "checkedAt": "2026-12-07T22:47:48+00:00"
     },
     {
       "source": "Kenya PPIP",
