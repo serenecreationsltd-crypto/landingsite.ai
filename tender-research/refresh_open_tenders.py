@@ -9,10 +9,11 @@ import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
+from http.cookiejar import CookieJar
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
-from urllib.request import Request, urlopen
+from urllib.request import HTTPCookieProcessor, Request, build_opener, urlopen
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
@@ -59,14 +60,18 @@ def reference_key(value):
     return re.sub(r"[^A-Z0-9]", "", value.upper())
 
 
-def fetch(url, data=None):
-    headers = {"User-Agent": "SereneCreationsTenderHub/1.0 (public tender index)", "Accept": "*/*"}
-    if data is not None:
-        headers["Content-Type"] = "application/json"
-    request = Request(url, data=data, headers=headers)
+def fetch(url, data=None, *, form=None, headers=None, opener=urlopen):
+    request_headers = {"User-Agent": "SereneCreationsTenderHub/1.0 (public tender index)", "Accept": "*/*"}
+    if form is not None:
+        data = urlencode(form).encode()
+        request_headers["Content-Type"] = "application/x-www-form-urlencoded"
+    elif data is not None:
+        request_headers["Content-Type"] = "application/json"
+    request_headers.update(headers or {})
+    request = Request(url, data=data, headers=request_headers)
     for attempt in range(3):
         try:
-            with urlopen(request, timeout=22) as response:
+            with opener(request, timeout=22) as response:
                 return response.read().decode("utf-8", errors="replace")
         except OSError:
             if attempt == 2:
@@ -150,6 +155,91 @@ def parse_egp(html):
     if not rows and table.select("tbody tr td"):
         raise ValueError("Unexpected Uganda eGP notice rows")
     return rows
+
+
+def egp_rows(read):
+    # The public current-bids table now loads its rows through DataTables.
+    # Keep the original parser for deployments that still serve the rows in HTML.
+    opener = build_opener(HTTPCookieProcessor(CookieJar()))
+    html = read(EGP, opener=opener.open)
+    page = BeautifulSoup(html, "html.parser")
+    table = page.find("table", id="current_bid_notices")
+    script = table.find_next("script") if table else None
+    settings = script.get_text() if script else ""
+    match = re.search(r"""scope:\s*['"]current['"]\s*,\s*_token:\s*['"]([^'"]+)['"]""", settings)
+    ajax_path = "/public-bids/api-archived-notices/ajax"
+    if ajax_path not in settings:
+        return parse_egp(html)
+    if not match:
+        raise ValueError("Missing Uganda eGP current-notices session configuration")
+
+    endpoint = urljoin(EGP, ajax_path)
+    origin = urlsplit(EGP)
+    headers = {"Accept": "application/json", "X-Requested-With": "XMLHttpRequest",
+               "Referer": EGP, "Origin": f"{origin.scheme}://{origin.netloc}"}
+    fields = ("procuring_entity", "type", "procurement_subject", "published_date", "deadline_date", "action_links")
+    per_page = 100
+    form = {
+        "scope": "current", "_token": match[1], "length": per_page, "search[value]": "",
+        "search[regex]": "false", "order[0][column]": "0", "order[0][dir]": "asc",
+    }
+    for index, field in enumerate(fields):
+        for name, value in {
+            "data": field, "name": "", "searchable": "true", "orderable": "true",
+            "search][value": "", "search][regex": "false",
+        }.items():
+            form[f"columns[{index}][{name}]"] = value
+
+    rows = []
+    start = 0
+    for page_number in range(12):
+        form.update(draw=page_number + 1, start=start)
+        payload = json.loads(read(endpoint, form=form, headers=headers, opener=opener.open))
+        if not isinstance(payload, dict):
+            raise ValueError("Unexpected Uganda eGP current-notices response")
+        total, items = payload.get("recordsFiltered"), payload.get("data")
+        if type(total) is not int or total < 0 or not isinstance(items, list) or (total > start and not items):
+            raise ValueError("Unexpected Uganda eGP current-notices response")
+        rows.extend(row for item in items if (row := egp_current_notice(item)))
+        start += len(items)
+        if start >= total:
+            if total and not rows:
+                raise ValueError("No parseable Uganda eGP current notices")
+            return rows
+    raise ValueError("Uganda eGP current-notices pagination exceeded the supported window")
+
+
+def egp_current_notice(item):
+    if not isinstance(item, dict):
+        return None
+    ref, title, buyer = (item.get(key) for key in ("procurement_ref", "subject_procurement", "procurement_name"))
+    days = (item.get("submission_deadline"), item.get("created_at"))
+    if not all(isinstance(value, str) and value.strip() for value in (ref, title, buyer, *days)):
+        return None
+    links = item.get("action_links")
+    if not isinstance(links, str):
+        return None
+    actions = BeautifulSoup(links, "html.parser")
+    details = next((a for a in actions.select("a[href]") if compact(a.get_text()).lower() == "view details"), None)
+    if details is None:
+        return None
+    url = urljoin(EGP, details["href"])
+    if urlsplit(url).hostname not in {"egpuganda.go.ug", "www.egpuganda.go.ug"}:
+        return None
+    try:
+        deadline = days[0].strip()
+        if len(deadline) == 10:
+            close = closing_value(deadline)
+        else:
+            day, clock = re.split(r"[T ]", deadline, maxsplit=1)
+            close = deadline_instant(deadline).isoformat() if re.search(r"(?:Z|[+-]\d{2}:\d{2})$", clock) else closing_value(day, clock)
+        published = date.fromisoformat(days[1][:10]).isoformat()
+    except ValueError:
+        return None
+    procurement_type = item.get("proc_types")
+    category_name = procurement_type.get("title") if isinstance(procurement_type, dict) else ""
+    category = CATEGORIES.get(category_name.lower(), "Procurement") if isinstance(category_name, str) else "Procurement"
+    return notice("Uganda eGP", title, ref, buyer, category, close, published, url)
 
 
 def parse_wb(text):
@@ -568,7 +658,7 @@ def fetch_source(name, source, now):
 def refresh(previous, now, read=fetch):
     today = now.astimezone(EAT).date().isoformat()
     adapters = {
-        "Uganda eGP": lambda: parse_egp(read(EGP)),
+        "Uganda eGP": lambda: egp_rows(read),
         "World Bank": lambda: wb_rows(read, today),
         "GOAL Uganda": lambda: parse_goal(read(GOAL)),
         "UNDP Procurement Notices": lambda: parse_undp(read(UNDP)),
