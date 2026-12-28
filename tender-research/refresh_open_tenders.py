@@ -675,6 +675,7 @@ def refresh(previous, now, read=fetch):
     with ThreadPoolExecutor(max_workers=len(adapters)) as executor:
         jobs = {name: executor.submit(fetch_source, name, adapter, now) for name, adapter in adapters.items()}
         for name, job in jobs.items():
+            reason = None
             try:
                 _, rows = job.result()
                 last_checked = stamp
@@ -692,6 +693,10 @@ def refresh(previous, now, read=fetch):
                     state = "reviewed" if rows else "unavailable"
                     last_checked = max((row["checkedAt"] for row in rows), default=None)
             metadata[name] = {"checkedAt": last_checked, "state": state, "openRecords": len(rows)}
+            metadata[name]["attemptedAt"] = stamp
+            if reason:
+                metadata[name]["error"] = reason
+                print(f"::warning title=Tender source check failed::{name} returned {reason}. Feed state: {state}.")
             for row in rows:
                 records.append({**row, "checkedAt": row["checkedAt"] if state == "reviewed" else last_checked})
     if not successful:
@@ -719,6 +724,10 @@ def main():
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         with Path(summary).open("a", encoding="utf-8") as output:
             print(f"Open Uganda tender references: **{coverage['uniqueOpen']}** / target {coverage['target']}", file=output)
+            for name, source in snapshot["sources"].items():
+                if "error" in source:
+                    print(f"- {name} failed ({source['error']}). Status: {source['state']}. "
+                          f"Last verified: {source['checkedAt'] or 'never'}.", file=output)
     if coverage["uniqueOpen"] < coverage["target"]:
         print(f"::warning::Only {coverage['uniqueOpen']} open Uganda tender references were available from the current sources")
 
