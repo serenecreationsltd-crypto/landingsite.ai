@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Refresh the Serene Tender Hub's East Africa open-notice snapshot."""
 
+from email.utils import parsedate_to_datetime
 import argparse
 import hashlib
 import json
@@ -73,6 +74,11 @@ def fetch(url, data=None, *, form=None, headers=None, opener=urlopen):
         try:
             with opener(request, timeout=22) as response:
                 return response.read().decode("utf-8", errors="replace")
+        except HTTPError as error:
+            # Leave throttled or denied sources to a later scheduled refresh.
+            if error.code not in (500, 502, 504) or (error.headers or {}).get("Retry-After") or attempt == 2:
+                raise
+            time.sleep(2 ** (attempt + 1))
         except OSError:
             if attempt == 2:
                 raise
@@ -554,6 +560,8 @@ def kenya_rows(read, now):
                "Request for Proposals", "Prequalification", "Framework Agreements"}
     for page in range(1, 21):
         query = urlencode({"perpage": 100, "page": page, "sortby": "published_at", "order": "desc"})
+        if page > 1:
+            time.sleep(4)
         result = json.loads(read(KENYA_ACTIVE + "?" + query))
         if not isinstance(result.get("data"), list) or result["current_page"] != page:
             raise ValueError("Unexpected Kenya active-tenders response")
@@ -655,6 +663,22 @@ def fetch_source(name, source, now):
     return name, list(by_reference.values())
 
 
+def retry_time(error, now):
+    delay = ((error.headers or {}).get("Retry-After") or "").strip()
+    try:
+        if delay.isascii() and delay.isdigit():
+            return now + timedelta(seconds=int(delay))
+        if delay:
+            return parsedate_to_datetime(delay).astimezone(timezone.utc)
+    except (ValueError, TypeError, OverflowError):
+        pass
+    if error.code == 403:
+        return now + timedelta(days=1)
+    if error.code == 429:
+        return now + timedelta(hours=3)
+    return None
+
+
 def refresh(previous, now, read=fetch):
     today = now.astimezone(EAT).date().isoformat()
     adapters = {
@@ -673,17 +697,33 @@ def refresh(previous, now, read=fetch):
     stamp = now.astimezone(timezone.utc).isoformat(timespec="seconds")
     successful = 0
     with ThreadPoolExecutor(max_workers=len(adapters)) as executor:
-        jobs = {name: executor.submit(fetch_source, name, adapter, now) for name, adapter in adapters.items()}
+        jobs = {}
+        deferred = {}
+        for name, adapter in adapters.items():
+            prior = previous.get("sources", {}).get(name, {})
+            resume = prior.get("retryAfter")
+            if not resume and prior.get("attemptedAt") and prior.get("error") in ("HTTP 403", "HTTP 429"):
+                hours = 24 if prior["error"] == "HTTP 403" else 3
+                resume = (datetime.fromisoformat(prior["attemptedAt"]) + timedelta(hours=hours)).isoformat()
+            waiting = resume and datetime.fromisoformat(resume) > now
+            if waiting:
+                deferred[name] = resume
+            jobs[name] = None if waiting else executor.submit(fetch_source, name, adapter, now)
         for name, job in jobs.items():
-            reason = None
+            reason = retry_at = None
             try:
+                if job is None:
+                    raise OSError("Scheduled provider cooldown")
                 _, rows = job.result()
                 last_checked = stamp
                 state = "ok"
                 successful += 1
             except (OSError, TypeError, ValueError, KeyError) as error:
+                if isinstance(error, HTTPError):
+                    retry_at = retry_time(error, datetime.now(timezone.utc))
                 reason = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
-                print(f"{name}: source check failed ({reason})")
+                if job is not None:
+                    print(f"{name}: source check failed ({reason})")
                 last_checked = previous.get("sources", {}).get(name, {}).get("checkedAt")
                 fresh = last_checked and now - datetime.fromisoformat(last_checked) <= MAX_STALE
                 rows = [row for row in previous.get("records", []) if row.get("source") == name and eligible(row, now)] if fresh else []
@@ -694,9 +734,17 @@ def refresh(previous, now, read=fetch):
                     last_checked = max((row["checkedAt"] for row in rows), default=None)
             metadata[name] = {"checkedAt": last_checked, "state": state, "openRecords": len(rows)}
             metadata[name]["attemptedAt"] = stamp
+            if job is None:
+                prior = previous["sources"][name]
+                metadata[name].update(attemptedAt=prior.get("attemptedAt"), retryAfter=deferred[name])
+                reason = prior.get("error", "provider cooldown")
+                metadata[name]["deferred"] = True
+            elif retry_at and retry_at > now:
+                metadata[name]["retryAfter"] = retry_at.isoformat(timespec="seconds")
             if reason:
                 metadata[name]["error"] = reason
-                print(f"::warning title=Tender source check failed::{name} returned {reason}. Feed state: {state}.")
+                detail = "deferred after " if job is None else ""
+                print(f"::warning title=Tender source check failed::{name}: {detail}{reason}. Feed state: {state}.")
             for row in rows:
                 records.append({**row, "checkedAt": row["checkedAt"] if state == "reviewed" else last_checked})
     if not successful:
@@ -726,7 +774,8 @@ def main():
             print(f"Open Uganda tender references: **{coverage['uniqueOpen']}** / target {coverage['target']}", file=output)
             for name, source in snapshot["sources"].items():
                 if "error" in source:
-                    print(f"- {name} failed ({source['error']}). Status: {source['state']}. "
+                    label = "deferred after" if source.get("deferred") else "failed with"
+                    print(f"- {name} {label} {source['error']}. Status: {source['state']}. "
                           f"Last verified: {source['checkedAt'] or 'never'}.", file=output)
     if coverage["uniqueOpen"] < coverage["target"]:
         print(f"::warning::Only {coverage['uniqueOpen']} open Uganda tender references were available from the current sources")
