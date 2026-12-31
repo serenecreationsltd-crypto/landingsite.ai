@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T14:24:19+00:00",
+  "generatedAt": "2026-12-31T21:21:49+00:00",
   "sources": {
     "Uganda eGP": {
-      "checkedAt": "2026-12-31T14:24:19+00:00",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
       "state": "ok",
       "openRecords": 54,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     },
     "World Bank": {
-      "checkedAt": "2026-12-31T14:24:19+00:00",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
       "state": "ok",
       "openRecords": 5,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     },
     "GOAL Uganda": {
-      "checkedAt": "2026-12-31T14:24:19+00:00",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
       "state": "ok",
       "openRecords": 0,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     },
     "UNDP Procurement Notices": {
-      "checkedAt": "2026-12-31T14:24:19+00:00",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
       "state": "ok",
       "openRecords": 3,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     },
     "UNIDO": {
       "checkedAt": "2026-11-21T08:17:10+00:00",
@@ -36,29 +36,30 @@
       "error": "HTTP 403"
     },
     "Welthungerhilfe Uganda": {
-      "checkedAt": "2026-12-31T14:24:19+00:00",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
       "state": "ok",
       "openRecords": 1,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     },
     "UNABSEC tender bulletin": {
-      "checkedAt": null,
-      "state": "unavailable",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
+      "state": "ok",
       "openRecords": 0,
-      "attemptedAt": "2026-12-31T14:24:19+00:00",
-      "error": "ValueError"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     },
     "Kenya PPIP": {
       "checkedAt": "2026-12-31T14:24:19+00:00",
-      "state": "ok",
-      "openRecords": 446,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "state": "cached",
+      "openRecords": 445,
+      "attemptedAt": "2026-12-31T21:21:49+00:00",
+      "retryAfter": "2026-12-31T21:22:33+00:00",
+      "error": "HTTP 429"
     },
     "Tanzania NeST": {
-      "checkedAt": "2026-12-31T14:24:19+00:00",
+      "checkedAt": "2026-12-31T21:21:49+00:00",
       "state": "ok",
       "openRecords": 104,
-      "attemptedAt": "2026-12-31T14:24:19+00:00"
+      "attemptedAt": "2026-12-31T21:21:49+00:00"
     }
   },
   "coverage": {
@@ -80,7 +81,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F2026%2F2027%2FG%2F52",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -92,9 +93,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-15",
       "publishedDate": "2026-12-31",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436951472_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/437167144_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -109,7 +110,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=Y9%2F2026%2F2027%2FG%2F72",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -139,7 +140,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2F2026%2F2027%2FG%2F82",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -154,7 +155,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR129%2F001%2F2026%2F2027%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -169,7 +170,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FNC%2F43",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -184,7 +185,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F007%2F2026%2F2027%2FW%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -199,7 +200,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F007%2F2026%2F2027%2FW%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -229,7 +230,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FNC%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -244,7 +245,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FNC%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -259,7 +260,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FG%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -274,7 +275,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FG%2F22",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -289,7 +290,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -304,7 +305,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=44%2F001%2F2026%2F2027%2FG%2F29",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -319,7 +320,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F023%2F2025%2F2026%2FW%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -334,7 +335,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F023%2F2025%2F2026%2FW%2F29",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -346,9 +347,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-21",
       "publishedDate": "2026-12-30",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/440385542_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/440602909_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -378,7 +379,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F88",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -393,7 +394,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR161%2F2025%2F2026%2FC%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -450,9 +451,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-07",
       "publishedDate": "2026-12-30",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439423192_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439640084_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -467,7 +468,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=63%2F2026%2F2027%2FG%2F104",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -482,7 +483,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F014%2F2026%2F2027%2FG%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -497,7 +498,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F009%2F2026%2F2027%2FW%2F84",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -512,7 +513,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FNC%2F24",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -527,7 +528,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR191%2F001%2F2026%2F2027%2FNC%2F55",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -542,7 +543,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR135%2F2026%2F2027%2FG%2F368",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -557,7 +558,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z1%2F2026%2F2027%2FG%2F260",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -572,7 +573,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=84R5%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -587,7 +588,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=83P10%2F2026%2F2027%2FG%2F161",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -602,7 +603,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=78J7%2F2026%2F2027%2FNC%2F66",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -617,7 +618,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F17",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -632,7 +633,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=52%2F035%2F2026%2F2027%2FG%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -647,7 +648,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F009%2F2026%2F2027%2FW%2F196",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -692,7 +693,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=DM120%2F2026%2F2027%2FG%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -707,7 +708,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=73D7%2F2026%2F2027%2FG%2F228",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -719,9 +720,9 @@
       "region": "Uganda",
       "closingDate": "2027-02-11",
       "publishedDate": "2026-12-29",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/440446322_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/440663719_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -736,7 +737,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2FTZA-2000003937-0257-NCB-W%2F2026-27%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -766,7 +767,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR170%2F2026%2F2027%2FG%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -793,9 +794,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-13",
       "publishedDate": "2026-12-29",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439795976_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/440013052_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -825,7 +826,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FG%2F137",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -840,7 +841,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A1%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -870,7 +871,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F004%2F2026%2F2027%2FW%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -885,7 +886,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=71B5%2F2026%2F2027%2FW%2F09",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -900,7 +901,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F28",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -915,7 +916,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F07",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -957,9 +958,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-29",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439798002_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/440015079_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -974,7 +975,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F003%2F2026%2F2027%2FW%2F58",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -989,7 +990,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F003%2F2026%2F2027%2FW%2F57",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1004,7 +1005,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F003%2F2026%2F2027%2FW%2F56",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1019,7 +1020,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FNC%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1034,7 +1035,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=8727%2F2026%2F2027%2FW%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1049,7 +1050,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=8219%2F2026%2F2027%2FW%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1064,7 +1065,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FW%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1079,7 +1080,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1094,7 +1095,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1109,7 +1110,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=69%2F004%2F2026%2F2027%2FNC%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1124,7 +1125,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=69%2F004%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1154,7 +1155,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=73D7%2F2026%2F2027%2FW%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1244,7 +1245,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2F2026%2F2027%2FG%2F74",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1289,7 +1290,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z2%2F2026%2F2027%2FNC%2F146",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1304,7 +1305,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR25%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1319,7 +1320,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F91",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1334,7 +1335,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F74",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1349,7 +1350,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F115",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1364,7 +1365,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F114",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1379,7 +1380,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F113",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1394,7 +1395,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FW%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1409,7 +1410,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1424,7 +1425,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR221%2F006%2F2026%2F2027%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1439,7 +1440,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR137%2F2026%2F2027%2FG%2F102",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1454,7 +1455,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR137%2F2026%2F2027%2FG%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1469,7 +1470,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F028%2F2026%2F2027%2FNC%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1484,7 +1485,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR126%2F2026%2F2027%2FNC%2F24",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1499,7 +1500,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F17",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1514,7 +1515,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1529,7 +1530,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F014%2F2026%2F2027%2FW%2F124",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1544,7 +1545,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F112",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1559,7 +1560,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7815%2F2026%2F2027%2FNC%2F27",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1574,7 +1575,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=71B7%2F2026%2F2027%2FG%2F234",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1589,7 +1590,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70Q2%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1604,7 +1605,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F36",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1619,7 +1620,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1723,7 +1724,7 @@
       "publishedDate": "2026-12-24",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52784",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1783,7 +1784,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FNC%2F62",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2068,7 +2069,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FNC%2F49",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2083,7 +2084,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2110,9 +2111,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-15",
       "publishedDate": "2026-12-23",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438584428_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438800906_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2124,9 +2125,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-15",
       "publishedDate": "2026-12-23",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438703962_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438920499_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2138,9 +2139,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-15",
       "publishedDate": "2026-12-23",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432407154_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432620583_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2350,7 +2351,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR155%2F2026%2F2027%2FG%2F14",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2680,7 +2681,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2698,21 +2699,6 @@
       "checkedAt": "2026-12-31T14:24:19+00:00"
     },
     {
-      "source": "Kenya PPIP",
-      "title": "PROPOSED DEVELOPMENT OF DRAINAGES WITHIN OKALOU MUNICIPALITY",
-      "reference": "2711814",
-      "procuringEntity": "Nyandarua County Government",
-      "category": "Works",
-      "location": "Kenya",
-      "region": "Kenya",
-      "closingDate": "2026-12-31T23:00:00+03:00",
-      "publishedDate": "2026-12-23",
-      "bidDocumentsUrl": "https://tenders.go.ke/tenders/318535",
-      "status": "active",
-      "country": "Kenya",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
-    },
-    {
       "source": "Tanzania NeST",
       "title": "Supply of Nine (9) Semen Laboratory Machines (C-SDTP)",
       "reference": "99/TZA-200003937-0263-ICB-G/2026-27/G/08",
@@ -2725,7 +2711,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2FTZA-200003937-0263-ICB-G%2F2026-27%2FG%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2752,9 +2738,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-29",
       "publishedDate": "2026-12-22",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439218566_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439435357_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2784,7 +2770,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FG%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2811,9 +2797,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-15",
       "publishedDate": "2026-12-22",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436353802_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436569179_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2825,9 +2811,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-14",
       "publishedDate": "2026-12-22",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433487012_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433700974_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2839,9 +2825,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-14",
       "publishedDate": "2026-12-22",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436568558_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436784041_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2868,9 +2854,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-13",
       "publishedDate": "2026-12-22",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439749378_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439966431_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3050,7 +3036,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR177%2F2026%2F2027%2FNC%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3080,7 +3066,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7410%2F2026%2F2027%2FW%2F06",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3095,7 +3081,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR30%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3350,7 +3336,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FG%2F20",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3365,7 +3351,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=85T7%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3422,9 +3408,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-21",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438906562_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/439123199_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3454,7 +3440,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FG%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3466,9 +3452,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-21",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438235956_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438452262_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3480,9 +3466,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-21",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438262294_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438478613_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3494,9 +3480,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-21",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438242034_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438458343_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3508,9 +3494,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-21",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438335230_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438551585_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3522,9 +3508,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-21",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438260268_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/438476586_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3599,7 +3585,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR95%2F2026%2F2027%2FW%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3776,9 +3762,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-12",
       "publishedDate": "2026-12-18",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436714430_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436929985_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3790,9 +3776,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-12",
       "publishedDate": "2026-12-18",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436617182_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436832689_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3819,9 +3805,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-11",
       "publishedDate": "2026-12-18",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433695690_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433909755_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3833,9 +3819,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-11",
       "publishedDate": "2026-12-18",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436860302_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/437075929_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4704,7 +4690,7 @@
       "publishedDate": "2026-12-18",
       "bidDocumentsUrl": "https://eu.eu-supply.com/ctm/Supplier/PublicPurchase/464378/0/0?b=WELTHUNGERHILFE",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5154,7 +5140,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR120%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5169,7 +5155,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR120%2F2026%2F2027%2FG%2F32",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5226,9 +5212,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-11",
       "publishedDate": "2026-12-17",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433365452_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433579354_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5273,7 +5259,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5288,7 +5274,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FNC%2F24",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5303,7 +5289,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR198%2F2026%2F2027%2FNC%2F07",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5333,7 +5319,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F2026%2F2027%2FW%2F21",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "UNDP Procurement Notices",
@@ -5347,7 +5333,7 @@
       "publishedDate": "2026-12-16",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52648",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5404,9 +5390,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-16",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435802730_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/436017835_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5433,9 +5419,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-07",
       "publishedDate": "2026-12-16",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/427664288_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/427875376_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5447,9 +5433,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-04",
       "publishedDate": "2026-12-16",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/437224982_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/437440789_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5536,9 +5522,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-11",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435624442_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435839459_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5595,9 +5581,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-07",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435460336_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435675272_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5609,9 +5595,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-07",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435630520_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/435845540_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5653,9 +5639,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432887316_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433100982_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5667,9 +5653,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432863004_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433076658_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5681,9 +5667,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432858952_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433072604_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5695,9 +5681,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432939992_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433153684_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5709,9 +5695,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-15",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433021032_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433234764_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5726,7 +5712,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR221%2F2026%2F2027%2FG%2F46",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5741,7 +5727,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2FTZA-2000003937-0256-ICB-G%2F2026-27%2FG%2F09",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5783,9 +5769,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-14",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432417284_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432630718_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5797,9 +5783,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-14",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432421336_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432634772_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5826,9 +5812,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-14",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433343166_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433557057_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5915,9 +5901,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-04",
       "publishedDate": "2026-12-14",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433156774_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433370573_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5929,9 +5915,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-04",
       "publishedDate": "2026-12-14",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433166904_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433380708_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5943,9 +5929,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-11",
       "publishedDate": "2026-12-11",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/434384530_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/434598935_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5960,7 +5946,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR106%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6002,9 +5988,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-11",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433663274_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433877323_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6016,9 +6002,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-05",
       "publishedDate": "2026-12-11",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433053448_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433267196_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6030,9 +6016,9 @@
       "region": "Uganda",
       "closingDate": "2027-02-12",
       "publishedDate": "2026-12-10",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432354478_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432567881_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6059,9 +6045,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-14",
       "publishedDate": "2026-12-10",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432992668_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433206386_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6073,9 +6059,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-10",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/434078604_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/434292858_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6087,9 +6073,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-05",
       "publishedDate": "2026-12-10",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/431523818_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/431736811_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6101,9 +6087,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-15",
       "publishedDate": "2026-12-09",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432178216_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432391532_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6325,9 +6311,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-09",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433489038_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/433703001_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6339,9 +6325,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-09",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/427163866_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/427374707_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "World Bank",
@@ -6355,7 +6341,7 @@
       "publishedDate": "2026-12-09",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486482",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6400,7 +6386,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FC%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8154,7 +8140,7 @@
       "publishedDate": "2026-12-07",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52445",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -8169,7 +8155,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F280",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -8181,9 +8167,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-06",
       "publishedDate": "2026-12-06",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432704976_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/432918552_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8225,9 +8211,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-04",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/429807796_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/430019942_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -8239,9 +8225,9 @@
       "region": "Uganda",
       "closingDate": "2027-01-08",
       "publishedDate": "2026-12-04",
-      "bidDocumentsUrl": "https://egpuganda.go.ug/index/429025760_egp",
+      "bidDocumentsUrl": "https://egpuganda.go.ug/index/429237520_egp",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8525,7 +8511,7 @@
       "publishedDate": "2026-12-03",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485335",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8690,7 +8676,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8734,7 +8720,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483741",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "World Bank",
@@ -8748,7 +8734,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483756",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "World Bank",
@@ -8762,7 +8748,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483699",
       "status": "active",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9047,7 +9033,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F56",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9092,7 +9078,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F020%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2026-12-31T14:24:19+00:00"
+      "checkedAt": "2026-12-31T21:21:49+00:00"
     },
     {
       "source": "Kenya PPIP",
