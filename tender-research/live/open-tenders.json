@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T17:19:54+00:00",
+  "generatedAt": "2027-01-01T23:31:45+00:00",
   "sources": {
     "Uganda eGP": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 54,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "World Bank": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 5,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "GOAL Uganda": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 0,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "UNDP Procurement Notices": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 3,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "UNIDO": {
       "checkedAt": "2026-11-21T08:17:10+00:00",
@@ -36,29 +36,28 @@
       "error": "HTTP 403"
     },
     "Welthungerhilfe Uganda": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 1,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "UNABSEC tender bulletin": {
-      "checkedAt": null,
-      "state": "unavailable",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
+      "state": "ok",
       "openRecords": 0,
-      "attemptedAt": "2027-01-01T17:19:54+00:00",
-      "error": "ValueError"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "Kenya PPIP": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 448,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     },
     "Tanzania NeST": {
-      "checkedAt": "2027-01-01T17:19:54+00:00",
+      "checkedAt": "2027-01-01T23:31:45+00:00",
       "state": "ok",
       "openRecords": 124,
-      "attemptedAt": "2027-01-01T17:19:54+00:00"
+      "attemptedAt": "2027-01-01T23:31:45+00:00"
     }
   },
   "coverage": {
@@ -80,7 +79,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=84R5%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -95,7 +94,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F2026%2F2027%2FG%2F52",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -110,7 +109,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F029%2F2026%2F2027%2FW%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -124,7 +123,7 @@
       "publishedDate": "2026-12-31",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/437167144_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -139,7 +138,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=Y9%2F2026%2F2027%2FG%2F72",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -154,7 +153,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319196",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -169,7 +168,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F004%2F2026%2F2027%2FG%2F22",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -184,7 +183,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319245",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -199,7 +198,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F54",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -214,7 +213,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR187%2F2026%2F2027%2FC%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -229,7 +228,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F83",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -244,7 +243,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2F2026%2F2027%2FG%2F82",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -259,7 +258,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=44%2F001%2F2026%2F2027%2FG%2F29",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -274,7 +273,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR129%2F001%2F2026%2F2027%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -289,7 +288,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=85T7%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -304,7 +303,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F86",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -319,7 +318,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F020%2F2026%2F2027%2FW%2F68",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -334,7 +333,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FNC%2F43",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -349,7 +348,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F35",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -364,7 +363,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F007%2F2026%2F2027%2FW%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -379,7 +378,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F007%2F2026%2F2027%2FW%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -394,7 +393,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FG%2F36",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -409,7 +408,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FG%2F35",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -424,7 +423,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -439,7 +438,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319244",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -454,7 +453,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=78J4%2F2026%2F2027%2FW%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -469,7 +468,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=76G4%2F2026%2F2027%2FW%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -484,7 +483,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=75F4%2F2026%2F2027%2FW%2F27",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -499,7 +498,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FNC%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -514,7 +513,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FNC%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -529,7 +528,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FG%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -544,7 +543,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FG%2F22",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -559,7 +558,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -574,7 +573,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=52%2F035%2F2026%2F2027%2FG%2F34",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -589,7 +588,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=43%2F2026%2F2027%2FW%2F20",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -604,7 +603,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=03%2F2026%2F2027%2FNC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -619,7 +618,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F023%2F2025%2F2026%2FW%2F31",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -634,7 +633,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F023%2F2025%2F2026%2FW%2F29",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -648,7 +647,7 @@
       "publishedDate": "2026-12-30",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/440602909_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -663,7 +662,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319145",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -678,7 +677,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F88",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -693,7 +692,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319250",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -708,7 +707,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR161%2F2025%2F2026%2FC%2F03",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -723,7 +722,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318988",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -738,7 +737,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319143",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -753,7 +752,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318705",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -767,7 +766,7 @@
       "publishedDate": "2026-12-30",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/439640084_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -782,7 +781,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=63%2F2026%2F2027%2FG%2F104",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -797,7 +796,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F014%2F2026%2F2027%2FG%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -812,7 +811,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F009%2F2026%2F2027%2FW%2F84",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -827,7 +826,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FNC%2F24",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -842,7 +841,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR191%2F001%2F2026%2F2027%2FNC%2F55",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -857,7 +856,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR135%2F2026%2F2027%2FG%2F368",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -872,7 +871,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z1%2F2026%2F2027%2FG%2F260",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -887,7 +886,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=83P10%2F2026%2F2027%2FG%2F161",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -902,7 +901,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=78J7%2F2026%2F2027%2FNC%2F66",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -917,7 +916,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F17",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -932,7 +931,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=52%2F035%2F2026%2F2027%2FG%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -947,7 +946,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F009%2F2026%2F2027%2FW%2F196",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -962,7 +961,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318933",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -977,7 +976,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318914",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -992,7 +991,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=DM120%2F2026%2F2027%2FG%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1007,7 +1006,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=73D7%2F2026%2F2027%2FG%2F228",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -1021,7 +1020,7 @@
       "publishedDate": "2026-12-29",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/440663719_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1036,7 +1035,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2FTZA-2000003937-0257-NCB-W%2F2026-27%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1051,7 +1050,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318900",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1066,7 +1065,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR170%2F2026%2F2027%2FG%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1081,7 +1080,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318804",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -1095,7 +1094,7 @@
       "publishedDate": "2026-12-29",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/440013052_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1110,7 +1109,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318830",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1125,7 +1124,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FG%2F137",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1140,7 +1139,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A1%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1155,7 +1154,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318866",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1170,7 +1169,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F004%2F2026%2F2027%2FW%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1185,7 +1184,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=71B5%2F2026%2F2027%2FW%2F09",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1200,7 +1199,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F28",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1215,7 +1214,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F07",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1230,7 +1229,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318896",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1245,7 +1244,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318873",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -1259,7 +1258,7 @@
       "publishedDate": "2026-12-29",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/440015079_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1274,7 +1273,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F003%2F2026%2F2027%2FW%2F58",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1289,7 +1288,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F003%2F2026%2F2027%2FW%2F57",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1304,7 +1303,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F003%2F2026%2F2027%2FW%2F56",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1319,7 +1318,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FNC%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1334,7 +1333,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=8727%2F2026%2F2027%2FW%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1349,7 +1348,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=8219%2F2026%2F2027%2FW%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1364,7 +1363,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=72C6%2F2026%2F2027%2FW%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1379,7 +1378,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F19",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1394,7 +1393,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70A2%2F2026%2F2027%2FW%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1409,7 +1408,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=69%2F004%2F2026%2F2027%2FNC%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1424,7 +1423,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=69%2F004%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1439,7 +1438,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318876",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1454,7 +1453,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=73D7%2F2026%2F2027%2FW%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1469,7 +1468,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319023",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1484,7 +1483,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318996",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1499,7 +1498,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318710",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1514,7 +1513,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318683",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1529,7 +1528,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318639",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1544,7 +1543,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2F2026%2F2027%2FG%2F74",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1559,7 +1558,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318794",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1574,7 +1573,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318702",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1589,7 +1588,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=88Z2%2F2026%2F2027%2FNC%2F146",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1604,7 +1603,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR25%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1619,7 +1618,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F91",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1634,7 +1633,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FW%2F74",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1649,7 +1648,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F115",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1664,7 +1663,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F114",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1679,7 +1678,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F113",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1694,7 +1693,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=X10%2F2026%2F2027%2FW%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1709,7 +1708,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1724,7 +1723,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR221%2F006%2F2026%2F2027%2FG%2F33",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1739,7 +1738,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR137%2F2026%2F2027%2FG%2F102",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1754,7 +1753,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR137%2F2026%2F2027%2FG%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1769,7 +1768,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR134%2F028%2F2026%2F2027%2FNC%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1784,7 +1783,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR126%2F2026%2F2027%2FNC%2F24",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1799,7 +1798,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F17",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1814,7 +1813,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR00%2F01%2F2026%2F2027%2FG%2F16",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1829,7 +1828,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F014%2F2026%2F2027%2FW%2F124",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1844,7 +1843,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F002%2F2026%2F2027%2FW%2F112",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1859,7 +1858,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F414%2F71B2%2FG%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1874,7 +1873,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7815%2F2026%2F2027%2FNC%2F27",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1889,7 +1888,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=71B7%2F2026%2F2027%2FG%2F234",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1904,7 +1903,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=70Q2%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1919,7 +1918,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F36",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -1934,7 +1933,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR261%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1949,7 +1948,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318671",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1964,7 +1963,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318663",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1979,7 +1978,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318527",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -1994,7 +1993,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318585",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2009,7 +2008,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318902",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2024,7 +2023,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318605",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "UNDP Procurement Notices",
@@ -2038,7 +2037,7 @@
       "publishedDate": "2026-12-24",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52784",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2053,7 +2052,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318442",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2068,7 +2067,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318410",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2083,7 +2082,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318405",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2098,7 +2097,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FNC%2F62",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2113,7 +2112,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318526",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2128,7 +2127,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318524",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2143,7 +2142,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318523",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2158,7 +2157,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318522",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2173,7 +2172,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318505",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2188,7 +2187,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318501",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2203,7 +2202,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318582",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2218,7 +2217,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318580",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2233,7 +2232,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318579",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2248,7 +2247,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318578",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2263,7 +2262,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318577",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2278,7 +2277,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318575",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2293,7 +2292,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318574",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2308,7 +2307,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318573",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2323,7 +2322,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318572",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2338,7 +2337,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318570",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2353,7 +2352,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318569",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2368,7 +2367,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318568",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2383,7 +2382,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FNC%2F49",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2398,7 +2397,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7205%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2413,7 +2412,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318222",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2427,7 +2426,7 @@
       "publishedDate": "2026-12-23",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438800906_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2441,7 +2440,7 @@
       "publishedDate": "2026-12-23",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438920499_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -2455,7 +2454,7 @@
       "publishedDate": "2026-12-23",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/432620583_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2470,7 +2469,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318356",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2485,7 +2484,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318638",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2500,7 +2499,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318641",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2515,7 +2514,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318361",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2530,7 +2529,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318351",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2545,7 +2544,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318348",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2560,7 +2559,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318345",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2575,7 +2574,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318091",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2590,7 +2589,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318298",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2605,7 +2604,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318610",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2620,7 +2619,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318609",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2635,7 +2634,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318608",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2650,7 +2649,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318607",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2665,7 +2664,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR155%2F2026%2F2027%2FG%2F14",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2680,7 +2679,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318401",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2695,7 +2694,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318397",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2710,7 +2709,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318396",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2725,7 +2724,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318394",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2740,7 +2739,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318393",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2755,7 +2754,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318392",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2770,7 +2769,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318391",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2785,7 +2784,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318390",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2800,7 +2799,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318389",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2815,7 +2814,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318387",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2830,7 +2829,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318385",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2845,7 +2844,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318378",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2860,7 +2859,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318377",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2875,7 +2874,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318376",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2890,7 +2889,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318375",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2905,7 +2904,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318374",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2920,7 +2919,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318370",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2935,7 +2934,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318368",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2950,7 +2949,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318367",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2965,7 +2964,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318395",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -2980,7 +2979,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318362",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -2995,7 +2994,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=S10%2F022%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3010,7 +3009,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318230",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3025,7 +3024,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2FTZA-200003937-0263-ICB-G%2F2026-27%2FG%2F08",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3040,7 +3039,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318126",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3054,7 +3053,7 @@
       "publishedDate": "2026-12-22",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/439435357_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3069,7 +3068,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318130",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3084,7 +3083,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319249",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3099,7 +3098,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FG%2F30",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3114,7 +3113,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318092",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3128,7 +3127,7 @@
       "publishedDate": "2026-12-22",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/436569179_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3142,7 +3141,7 @@
       "publishedDate": "2026-12-22",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433700974_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3156,7 +3155,7 @@
       "publishedDate": "2026-12-22",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/436784041_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3171,7 +3170,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317996",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3185,7 +3184,7 @@
       "publishedDate": "2026-12-22",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/439966431_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3200,7 +3199,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318074",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3215,7 +3214,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318070",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3230,7 +3229,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318068",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3245,7 +3244,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318063",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3260,7 +3259,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318089",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3275,7 +3274,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318221",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3290,7 +3289,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318226",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3305,7 +3304,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318224",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3320,7 +3319,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318086",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3335,7 +3334,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317985",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3350,7 +3349,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318093",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3365,7 +3364,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR177%2F2026%2F2027%2FNC%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3380,7 +3379,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318133",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3395,7 +3394,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=7410%2F2026%2F2027%2FW%2F06",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3410,7 +3409,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR30%2F2026%2F2027%2FC%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3425,7 +3424,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318227",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3440,7 +3439,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318636",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3455,7 +3454,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318320",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3470,7 +3469,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318318",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3485,7 +3484,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318316",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3500,7 +3499,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318311",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3515,7 +3514,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318309",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3530,7 +3529,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318414",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3545,7 +3544,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318334",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3560,7 +3559,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318326",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3575,7 +3574,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318324",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3590,7 +3589,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318307",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3605,7 +3604,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318303",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3620,7 +3619,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318301",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3635,7 +3634,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318305",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3650,7 +3649,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318013",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3665,7 +3664,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=FA%2F2026%2F2027%2F307%2FX8%2FG%2F20",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3680,7 +3679,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317891",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3695,7 +3694,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317975",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3710,7 +3709,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317970",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3724,7 +3723,7 @@
       "publishedDate": "2026-12-21",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/439123199_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3739,7 +3738,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317727",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3754,7 +3753,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FG%2F18",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3768,7 +3767,7 @@
       "publishedDate": "2026-12-21",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438452262_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3782,7 +3781,7 @@
       "publishedDate": "2026-12-21",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438478613_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3796,7 +3795,7 @@
       "publishedDate": "2026-12-21",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438458343_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3810,7 +3809,7 @@
       "publishedDate": "2026-12-21",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438551585_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -3824,7 +3823,7 @@
       "publishedDate": "2026-12-21",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/438476586_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3839,7 +3838,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317968",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3854,7 +3853,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318027",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3869,7 +3868,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318034",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3884,7 +3883,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317887",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -3899,7 +3898,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR95%2F2026%2F2027%2FW%2F05",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3914,7 +3913,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317982",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3929,7 +3928,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317983",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3944,7 +3943,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317888",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3959,7 +3958,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317885",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3974,7 +3973,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318584",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -3989,7 +3988,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317735",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4004,7 +4003,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317734",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4019,7 +4018,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317732",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4034,7 +4033,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317763",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4049,7 +4048,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317730",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4064,7 +4063,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317765",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -4078,7 +4077,7 @@
       "publishedDate": "2026-12-18",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/436929985_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -4092,7 +4091,7 @@
       "publishedDate": "2026-12-18",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/436832689_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4107,7 +4106,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317738",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -4121,7 +4120,7 @@
       "publishedDate": "2026-12-18",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433909755_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -4135,7 +4134,7 @@
       "publishedDate": "2026-12-18",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/437075929_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4150,7 +4149,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317876",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4165,7 +4164,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318100",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4180,7 +4179,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318108",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4195,7 +4194,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318106",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4210,7 +4209,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318105",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4225,7 +4224,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318103",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4240,7 +4239,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318131",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4255,7 +4254,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318129",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4270,7 +4269,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318128",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4285,7 +4284,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318127",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4300,7 +4299,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318125",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4315,7 +4314,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318124",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4330,7 +4329,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318121",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4345,7 +4344,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318120",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4360,7 +4359,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318102",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4375,7 +4374,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318119",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4390,7 +4389,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318117",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4405,7 +4404,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318116",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4420,7 +4419,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318115",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4435,7 +4434,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318113",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4450,7 +4449,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318112",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4465,7 +4464,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318098",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4480,7 +4479,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318096",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4495,7 +4494,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318095",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4510,7 +4509,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318094",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4525,7 +4524,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318140",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -4540,7 +4539,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR39%2F2026%2F2027%2FW%2F15",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4555,7 +4554,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318078",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4570,7 +4569,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318076",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4585,7 +4584,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318071",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4600,7 +4599,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318066",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4615,7 +4614,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318064",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4630,7 +4629,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318061",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4645,7 +4644,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318060",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4660,7 +4659,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318058",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4675,7 +4674,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318055",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4690,7 +4689,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318052",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4705,7 +4704,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318163",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4720,7 +4719,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318162",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4735,7 +4734,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318161",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4750,7 +4749,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318159",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4765,7 +4764,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318158",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4780,7 +4779,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318157",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4795,7 +4794,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318156",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4810,7 +4809,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318155",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4825,7 +4824,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318154",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4840,7 +4839,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318153",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4855,7 +4854,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318152",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4870,7 +4869,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318150",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4885,7 +4884,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318147",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4900,7 +4899,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318146",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4915,7 +4914,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318145",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4930,7 +4929,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318144",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4945,7 +4944,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318142",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4960,7 +4959,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318141",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4975,7 +4974,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317745",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -4990,7 +4989,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317746",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5005,7 +5004,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/319078",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Welthungerhilfe Uganda",
@@ -5019,7 +5018,7 @@
       "publishedDate": "2026-12-18",
       "bidDocumentsUrl": "https://eu.eu-supply.com/ctm/Supplier/PublicPurchase/464378/0/0?b=WELTHUNGERHILFE",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5034,7 +5033,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318090",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5049,7 +5048,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317778",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5064,7 +5063,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317841",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5079,7 +5078,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317838",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5094,7 +5093,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317832",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5109,7 +5108,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317822",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5124,7 +5123,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317819",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5139,7 +5138,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317817",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5154,7 +5153,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317812",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5169,7 +5168,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317806",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5184,7 +5183,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317804",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5199,7 +5198,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317814",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5214,7 +5213,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317802",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5229,7 +5228,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317818",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5244,7 +5243,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317816",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5259,7 +5258,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317827",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5274,7 +5273,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317831",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5289,7 +5288,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317826",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5304,7 +5303,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317803",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5319,7 +5318,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317824",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5334,7 +5333,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317795",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5349,7 +5348,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317792",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5364,7 +5363,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317836",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5379,7 +5378,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317839",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5394,7 +5393,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317829",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5409,7 +5408,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317837",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5424,7 +5423,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317796",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5439,7 +5438,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317402",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5454,7 +5453,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317400",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5469,7 +5468,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR120%2F2026%2F2027%2FG%2F12",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5484,7 +5483,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR120%2F2026%2F2027%2FG%2F32",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5499,7 +5498,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317782",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5514,7 +5513,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317601",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5529,7 +5528,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317615",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5543,7 +5542,7 @@
       "publishedDate": "2026-12-17",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433579354_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5558,7 +5557,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317844",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5573,7 +5572,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317663",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5588,7 +5587,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR33%2F2026%2F2027%2FW%2F01",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5603,7 +5602,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FNC%2F24",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5618,7 +5617,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR198%2F2026%2F2027%2FNC%2F07",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5633,7 +5632,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317671",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -5648,7 +5647,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F2026%2F2027%2FW%2F21",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "UNDP Procurement Notices",
@@ -5662,7 +5661,7 @@
       "publishedDate": "2026-12-16",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52648",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5677,7 +5676,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317594",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5692,7 +5691,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317528",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5707,7 +5706,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317525",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5721,7 +5720,7 @@
       "publishedDate": "2026-12-16",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/436017835_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5736,7 +5735,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317595",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5750,7 +5749,7 @@
       "publishedDate": "2026-12-16",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/427875376_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5764,7 +5763,7 @@
       "publishedDate": "2026-12-16",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/437440789_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5779,7 +5778,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317690",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5794,7 +5793,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317404",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5809,7 +5808,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317401",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5824,7 +5823,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317399",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5839,7 +5838,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317403",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5853,7 +5852,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/435839459_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5868,7 +5867,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317350",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5883,7 +5882,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317344",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5898,7 +5897,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317336",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5912,7 +5911,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/435675272_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5926,7 +5925,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/435845540_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5941,7 +5940,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317307",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -5956,7 +5955,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317362",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5970,7 +5969,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433100982_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5984,7 +5983,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433076658_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -5998,7 +5997,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433072604_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6012,7 +6011,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433153684_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6026,7 +6025,7 @@
       "publishedDate": "2026-12-15",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433234764_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -6041,7 +6040,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR221%2F2026%2F2027%2FG%2F46",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -6056,7 +6055,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=99%2FTZA-2000003937-0256-ICB-G%2F2026-27%2FG%2F09",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6071,7 +6070,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317233",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6086,7 +6085,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317232",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6100,7 +6099,7 @@
       "publishedDate": "2026-12-14",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/432630718_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6114,7 +6113,7 @@
       "publishedDate": "2026-12-14",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/432634772_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6129,7 +6128,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317585",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6143,7 +6142,7 @@
       "publishedDate": "2026-12-14",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433557057_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6158,7 +6157,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317176",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6173,7 +6172,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317376",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6188,7 +6187,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317374",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6203,7 +6202,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317372",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6218,7 +6217,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317371",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6232,7 +6231,7 @@
       "publishedDate": "2026-12-14",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433370573_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6246,7 +6245,7 @@
       "publishedDate": "2026-12-14",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433380708_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6260,7 +6259,7 @@
       "publishedDate": "2026-12-11",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/434598935_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -6275,7 +6274,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR106%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6290,7 +6289,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317159",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6305,7 +6304,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317112",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6319,7 +6318,7 @@
       "publishedDate": "2026-12-11",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433877323_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6333,7 +6332,7 @@
       "publishedDate": "2026-12-11",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433267196_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6347,7 +6346,7 @@
       "publishedDate": "2026-12-10",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/432567881_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6362,7 +6361,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317520",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6376,7 +6375,7 @@
       "publishedDate": "2026-12-10",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433206386_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6390,7 +6389,7 @@
       "publishedDate": "2026-12-10",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/434292858_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6404,7 +6403,7 @@
       "publishedDate": "2026-12-10",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/431736811_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6418,7 +6417,7 @@
       "publishedDate": "2026-12-09",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/432391532_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6433,7 +6432,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316847",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6448,7 +6447,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316885",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6463,7 +6462,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316881",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6478,7 +6477,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316880",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6493,7 +6492,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316877",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6508,7 +6507,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316870",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6523,7 +6522,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316857",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6538,7 +6537,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316841",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6553,7 +6552,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316831",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6568,7 +6567,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316894",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6583,7 +6582,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316893",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6598,7 +6597,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316868",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6613,7 +6612,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316865",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6628,7 +6627,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316892",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6642,7 +6641,7 @@
       "publishedDate": "2026-12-09",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/433703001_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -6656,7 +6655,7 @@
       "publishedDate": "2026-12-09",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/427374707_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "World Bank",
@@ -6670,7 +6669,7 @@
       "publishedDate": "2026-12-09",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486482",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6685,7 +6684,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316808",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6700,7 +6699,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316498",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -6715,7 +6714,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FC%2F10",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6730,7 +6729,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316799",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6745,7 +6744,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316929",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6760,7 +6759,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316838",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6775,7 +6774,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317523",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6790,7 +6789,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317514",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6805,7 +6804,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317511",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6820,7 +6819,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317276",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6835,7 +6834,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317244",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6850,7 +6849,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317243",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6865,7 +6864,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317242",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6880,7 +6879,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317240",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6895,7 +6894,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317239",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6910,7 +6909,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317238",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6925,7 +6924,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316753",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6940,7 +6939,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316558",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6955,7 +6954,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316556",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6970,7 +6969,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316545",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -6985,7 +6984,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316542",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7000,7 +6999,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316534",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7015,7 +7014,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316533",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7030,7 +7029,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316530",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7045,7 +7044,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316524",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7060,7 +7059,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316521",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7075,7 +7074,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316515",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7090,7 +7089,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316514",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7105,7 +7104,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316506",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7120,7 +7119,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316503",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7135,7 +7134,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316232",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7150,7 +7149,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316222",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7165,7 +7164,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316219",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7180,7 +7179,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316206",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7195,7 +7194,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316204",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7210,7 +7209,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316198",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7225,7 +7224,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316220",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7240,7 +7239,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316224",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7255,7 +7254,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316230",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7270,7 +7269,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316223",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7285,7 +7284,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316213",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7300,7 +7299,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316210",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7315,7 +7314,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316205",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7330,7 +7329,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316203",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7345,7 +7344,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316201",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7360,7 +7359,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316390",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7375,7 +7374,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316388",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7390,7 +7389,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316384",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7405,7 +7404,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316382",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7420,7 +7419,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316378",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7435,7 +7434,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316376",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7450,7 +7449,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316435",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7465,7 +7464,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316431",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7480,7 +7479,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316425",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7495,7 +7494,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316422",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7510,7 +7509,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316421",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7525,7 +7524,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316414",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7540,7 +7539,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316412",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7555,7 +7554,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316408",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7570,7 +7569,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316934",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7585,7 +7584,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317187",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7600,7 +7599,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316932",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7615,7 +7614,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316930",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7630,7 +7629,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316928",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7645,7 +7644,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316869",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7660,7 +7659,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316867",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7675,7 +7674,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316864",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7690,7 +7689,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316862",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7705,7 +7704,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316860",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7720,7 +7719,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316859",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7735,7 +7734,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316858",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7750,7 +7749,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316854",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7765,7 +7764,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316850",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7780,7 +7779,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316849",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7795,7 +7794,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316843",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7810,7 +7809,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316840",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7825,7 +7824,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316834",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7840,7 +7839,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316829",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7855,7 +7854,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316825",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7870,7 +7869,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316819",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7885,7 +7884,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316814",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7900,7 +7899,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316812",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7915,7 +7914,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316796",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7930,7 +7929,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316790",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7945,7 +7944,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316792",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7960,7 +7959,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316466",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7975,7 +7974,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316287",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -7990,7 +7989,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316286",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8005,7 +8004,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316284",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8020,7 +8019,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316283",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8035,7 +8034,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316282",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8050,7 +8049,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316280",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8065,7 +8064,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316278",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8080,7 +8079,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316277",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8095,7 +8094,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316276",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8110,7 +8109,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316275",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8125,7 +8124,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316274",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8140,7 +8139,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316273",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8155,7 +8154,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316271",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8170,7 +8169,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316270",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8185,7 +8184,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316269",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8200,7 +8199,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316267",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8215,7 +8214,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316266",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8230,7 +8229,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316265",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8245,7 +8244,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316264",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8260,7 +8259,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316263",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8275,7 +8274,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316262",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8290,7 +8289,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316261",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8305,7 +8304,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316260",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8320,7 +8319,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316258",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8335,7 +8334,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316256",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8350,7 +8349,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316255",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8365,7 +8364,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316254",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8380,7 +8379,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316253",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8395,7 +8394,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316252",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8410,7 +8409,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316250",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8425,7 +8424,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/317246",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8440,7 +8439,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316444",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8455,7 +8454,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316324",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "UNDP Procurement Notices",
@@ -8469,7 +8468,7 @@
       "publishedDate": "2026-12-07",
       "bidDocumentsUrl": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52445",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -8484,7 +8483,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F280",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -8498,7 +8497,7 @@
       "publishedDate": "2026-12-06",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/432918552_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8513,7 +8512,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316062",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8528,7 +8527,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316101",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -8542,7 +8541,7 @@
       "publishedDate": "2026-12-04",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/430019942_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Uganda eGP",
@@ -8556,7 +8555,7 @@
       "publishedDate": "2026-12-04",
       "bidDocumentsUrl": "https://egpuganda.go.ug/index/429237520_egp",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8571,7 +8570,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316121",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8586,7 +8585,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316027",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8601,7 +8600,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316028",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8616,7 +8615,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316088",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8631,7 +8630,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316085",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8646,7 +8645,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316082",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8661,7 +8660,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316080",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8676,7 +8675,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316093",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8691,7 +8690,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316092",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8706,7 +8705,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316078",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8721,7 +8720,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316077",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8736,7 +8735,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316075",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8751,7 +8750,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316042",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8766,7 +8765,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316074",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8781,7 +8780,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316069",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8796,7 +8795,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316060",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8811,7 +8810,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316056",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8826,7 +8825,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/316055",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "World Bank",
@@ -8840,7 +8839,7 @@
       "publishedDate": "2026-12-03",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485335",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8855,7 +8854,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315533",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8870,7 +8869,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315537",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8885,7 +8884,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315859",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8900,7 +8899,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315857",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8915,7 +8914,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/318858",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8930,7 +8929,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315854",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8945,7 +8944,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315852",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8960,7 +8959,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315849",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8975,7 +8974,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315786",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -8990,7 +8989,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315784",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -9005,7 +9004,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR24%2F2026%2F2027%2FW%2F04",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9020,7 +9019,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315291",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9035,7 +9034,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/315292",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "World Bank",
@@ -9049,7 +9048,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483741",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "World Bank",
@@ -9063,7 +9062,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483756",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "World Bank",
@@ -9077,7 +9076,7 @@
       "publishedDate": "2026-11-25",
       "bidDocumentsUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483699",
       "status": "active",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9092,7 +9091,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314495",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9107,7 +9106,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314494",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9122,7 +9121,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314559",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9137,7 +9136,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314598",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9152,7 +9151,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314571",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9167,7 +9166,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314676",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9182,7 +9181,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314587",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9197,7 +9196,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314570",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9212,7 +9211,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314596",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9227,7 +9226,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314344",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9242,7 +9241,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/314343",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9257,7 +9256,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313246",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9272,7 +9271,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313367",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9287,7 +9286,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313224",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9302,7 +9301,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313325",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9317,7 +9316,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313322",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9332,7 +9331,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313321",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9347,7 +9346,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313317",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -9362,7 +9361,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR152%2F2026%2F2027%2FG%2F56",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9377,7 +9376,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/312157",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9392,7 +9391,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/311406",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -9407,7 +9406,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR36%2F020%2F2026%2F2027%2FC%2F02",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9422,7 +9421,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/308590",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9437,7 +9436,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/308805",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Tanzania NeST",
@@ -9452,7 +9451,7 @@
       "bidDocumentsUrl": "https://nest.go.tz/tenders/published-tenders?reference=TR212%2F2026%2F2027%2FG%2F288",
       "status": "active",
       "country": "Tanzania",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9467,7 +9466,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/296102",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9482,7 +9481,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/313936",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9497,7 +9496,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/278966",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9512,7 +9511,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/303673",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     },
     {
       "source": "Kenya PPIP",
@@ -9527,7 +9526,7 @@
       "bidDocumentsUrl": "https://tenders.go.ke/tenders/280701",
       "status": "active",
       "country": "Kenya",
-      "checkedAt": "2027-01-01T17:19:54+00:00"
+      "checkedAt": "2027-01-01T23:31:45+00:00"
     }
   ]
 }
